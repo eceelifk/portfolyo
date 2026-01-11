@@ -1,0 +1,32 @@
+﻿
+> portfolio@0.0.0 build
+> vite build
+
+[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32mÔ£ô[39m 4 modules transformed.
+node.exe : [31mÔ£ù[39m Build failed in 287ms
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([31mÔ£ù[39m Build failed in 287ms:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[31merror during build:
+[31m[@tailwindcss/vite:generate:build] Cannot apply unknown utility class `hover:bg-lila`[31m
+file: [36mC:/Users/elife/OneDrive/Desktop/portfolyom/src/index.css[31m
+    at onInvalidCandidate (file:///C:/Users/elife/OneDrive/Desktop/portfolyom/node_modules/tailwindcss/dist/chunk-CT46Q
+CH7.mjs:21:1511)
+    at Ce (file:///C:/Users/elife/OneDrive/Desktop/portfolyom/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:16:36652
+)
+    at file:///C:/Users/elife/OneDrive/Desktop/portfolyom/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:355
+    at br (file:///C:/Users/elife/OneDrive/Desktop/portfolyom/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:3:1718)
+    at I (file:///C:/Users/elife/OneDrive/Desktop/portfolyom/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:3:1377)
+    at Ae (file:///C:/Users/elife/OneDrive/Desktop/portfolyom/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:21:172)
+    at Wi (file:///C:/Users/elife/OneDrive/Desktop/portfolyom/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38:294)
+    at async Za (file:///C:/Users/elife/OneDrive/Desktop/portfolyom/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38
+:631)
+    at async rf (file:///C:/Users/elife/OneDrive/Desktop/portfolyom/node_modules/tailwindcss/dist/chunk-CT46QCH7.mjs:38
+:1406)
+    at async lu (file:///C:/Users/elife/OneDrive/Desktop/portfolyom/node_modules/@tailwindcss/node/dist/index.mjs:10:34
+58)[39m

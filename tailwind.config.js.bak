@@ -1,0 +1,47 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+    content: [
+        "./index.html",
+        "./src/**/*.{js,ts,jsx,tsx}",
+    ],
+    darkMode: 'class', // Enable dark mode with class strategy
+    theme: {
+        extend: {
+            colors: {
+                lila: {
+                    light: '#E6E6FA', // Lavender
+                    DEFAULT: '#D8BFD8', // Thistle
+                    dark: '#BA55D3', // MediumOrchid
+                },
+                pink: {
+                    light: '#FFE4E1', // MistyRose
+                    DEFAULT: '#FFB6C1', // LightPink
+                    dark: '#DB7093', // PaleVioletRed
+                },
+                dark: {
+                    bg: '#1a1a2e',
+                    card: '#16213e',
+                    text: '#e94560',
+                }
+            },
+            fontFamily: {
+                sans: ['Inter', 'sans-serif'],
+            },
+            animation: {
+                'fade-in': 'fadeIn 0.5s ease-out',
+                'fade-in-up': 'fadeInUp 0.8s ease-out',
+            },
+            keyframes: {
+                fadeIn: {
+                    '0%': { opacity: '0' },
+                    '100%': { opacity: '1' },
+                },
+                fadeInUp: {
+                    '0%': { opacity: '0', transform: 'translateY(20px)' },
+                    '100%': { opacity: '1', transform: 'translateY(0)' },
+                },
+            }
+        },
+    },
+    plugins: [],
+}
