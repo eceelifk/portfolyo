@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-light: #F3E8FF;
+  --color-brand: #a855f7;
+  --color-brand-dark: #7e22ce;
+
+  --color-accent-light: #fce7f3;
+  --color-accent: #ec4899;
+  --color-accent-dark: #be185d;
+
+  /* Orijinal renkler (Navbar icin eklendi) */
+  --color-lila-light: #F3E8FF;
+  --color-lila: #D8B4FE;
+  --color-lila-dark: #C084FC;
+  --color-pink-light: #FFF0F5;
+  --color-pink: #FFB7C5;
+  --color-pink-dark: #FF69B4;
+
+  --color-dark-bg: #09090b;
+  --color-dark-card: #18181b;
+  --color-dark-text: #e4e4e7;
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  @keyframes pulseSlow {
+    0%, 100% { opacity: 0.4; transform: scale(1); }
+    50% { opacity: 0.7; transform: scale(1.05); }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  --animate-pulse-slow: pulseSlow 8s ease-in-out infinite;
+  --animate-float: float 5s ease-in-out infinite;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply antialiased text-gray-800 bg-slate-50 dark:bg-dark-bg transition-colors duration-500 font-sans;
+  }
+
+  ::selection {
+    @apply bg-brand-light text-brand-dark dark:bg-brand-dark dark:text-brand-light;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 dark:bg-gray-700 rounded-full hover:bg-brand dark:hover:bg-brand-dark transition-colors;
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Glassmorphism utils */
+.glass {
+  @apply bg-white/70 dark:bg-dark-card/60 backdrop-blur-xl border border-white/20 dark:border-white/5;
+}
+
+.glass-card {
+  @apply bg-white/70 dark:bg-dark-card/60 backdrop-blur-xl border border-white/20 dark:border-white/5 shadow-[0_8px_30px_rgb(0,0,0,0.04)] dark:shadow-[0_8px_30px_rgb(0,0,0,0.1)];
+}

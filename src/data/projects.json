@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "title": {
+      "tr": "Rossmann – Mağaza Satış Tahmini",
+      "en": "Rossmann - Store Sales Forecasting"
+    },
+    "description": {
+      "tr": "1 milyondan fazla veri üzerinde LSTM, GRU ve XGBoost modelleri kullanılarak, öznitelik mühendisliği ile optimize edilmiş zaman serisi satış tahmin sistemi geliştirildi ve %88.63 R² başarısı elde edildi.",
+      "en": "A time series sales forecasting system optimized with feature engineering was developed using LSTM, GRU, and XGBoost models on over 1 million data points, achieving 88.63% R² success."
+    },
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=800",
+    "technologies": ["Python", "PyTorch", "XGBoost", "Pandas", "Scikit-learn"],
+    "githubUrl": "https://github.com/eceelifk",
+    "liveUrl": "#",
+    "category": "Data Science"
+  },
+  {
+    "id": 2,
+    "title": {
+      "tr": "Müşteri Deneyimi ve Akıllı SSS Asistanı",
+      "en": "Customer Experience and Smart FAQ Assistant"
+    },
+    "description": {
+      "tr": "Doğal dil işleme teknikleri kullanılarak müşteri sorularını analiz eden ve bağlama uygun yanıtlar üreten uçtan uca akıllı SSS asistanı geliştirildi.",
+      "en": "An end-to-end smart FAQ assistant was developed that analyzes customer questions using natural language processing techniques and generates contextually appropriate responses."
+    },
+    "image": "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&q=80&w=800",
+    "technologies": ["Python", "NLP", "React.js", "Node.js"],
+    "githubUrl": "https://github.com/eceelifk",
+    "liveUrl": "#",
+    "category": "AI & Web"
+  },
+  {
+    "id": 3,
+    "title": {
+      "tr": "Tarifim – Full-Stack Web Uygulaması",
+      "en": "MyRecipe – Full-Stack Web Application"
+    },
+    "description": {
+      "tr": "Kullanıcı bazlı içerik yönetimi, dinamik arama ve etkileşimli puanlama sistemi sağlayan; korumalı rotalar, şifreleme algoritmaları ve MVC deseniyle optimize edilmiş uçtan uca (full-stack) web mimarisi geliştirildi.",
+      "en": "An optimized end-to-end (full-stack) web architecture was developed using protected routes, encryption algorithms, and the MVC pattern, providing user-based content management, dynamic search, and an interactive rating system."
+    },
+    "image": "https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&q=80&w=800",
+    "technologies": ["React.js", "Node.js", "Express.js", "MongoDB", "Context API"],
+    "githubUrl": "https://github.com/eceelifk",
+    "liveUrl": "#",
+    "category": "Web"
+  },
+  {
+    "id": 4,
+    "title": {
+      "tr": "Kişisel Portfolyo Web Sitesi",
+      "en": "Personal Portfolio Website"
+    },
+    "description": {
+      "tr": "Çoklu dil (TR/EN) ve tema (Dark/Light) desteği sunan, tam uyumlu ve yüksek performanslı bir web uygulaması geliştirildi.",
+      "en": "A fully responsive and high-performance web application featuring multi-language (TR/EN) and theme (Dark/Light) support was developed."
+    },
+    "image": "https://images.unsplash.com/photo-1507238692062-8a0cb9c1415e?auto=format&fit=crop&q=80&w=800",
+    "technologies": ["React JS", "Tailwind CSS v4", "Context API", "Local Storage"],
+    "githubUrl": "https://github.com/eceelifk",
+    "liveUrl": "#",
+    "category": "Web"
+  },
+  {
+    "id": 5,
+    "title": {
+      "tr": "RumeliLearn – Online Eğitim Platformu",
+      "en": "RumeliLearn - Online Education Platform"
+    },
+    "description": {
+      "tr": "Context API ve Local Storage ile kullanıcı ilerleme takibi, dinamik kurs filtreleme ve favori yönetimi özelliklerine sahip, tam kapsamlı bir eğitim platformu geliştirildi.",
+      "en": "A comprehensive education platform was developed featuring user progress tracking, dynamic course filtering, and favorites management using Context API and Local Storage."
+    },
+    "image": "https://images.unsplash.com/photo-1501504905252-473c47e087f8?auto=format&fit=crop&q=80&w=800",
+    "technologies": ["React JS", "Tailwind CSS v4", "Context API", "Local Storage"],
+    "githubUrl": "https://github.com/eceelifk",
+    "liveUrl": "#",
+    "category": "Web"
+  },
+  {
+    "id": 6,
+    "title": {
+      "tr": "RumeliCare – Poliklinik Yönetim Sistemi",
+      "en": "RumeliCare - Polyclinic Management System"
+    },
+    "description": {
+      "tr": "Randevu çakışma kontrolü, otomatik faturalandırma ve ilaç alerji denetimi sağlayan; trigger, stored procedure ve view yapılarıyla optimize edilmiş ilişkisel veritabanı mimarisi geliştirildi.",
+      "en": "An optimized relational database architecture was developed using triggers, stored procedures, and views, providing appointment conflict checking, automated billing, and drug allergy auditing."
+    },
+    "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=800",
+    "technologies": ["SQL (MS SQL Server)", "Relational Database Design", "T-SQL"],
+    "githubUrl": "https://github.com/eceelifk",
+    "liveUrl": "#",
+    "category": "Database"
+  },
+  {
+    "id": 7,
+    "title": {
+      "tr": "Kurumsal Ağ Tasarımı ve Uygulaması",
+      "en": "Enterprise Network Design and Implementation"
+    },
+    "description": {
+      "tr": "VLAN yapılandırması ile departman bazlı ağ segmentasyonu ve güvenliği sağlandı. OSPF, DHCP ve NAT konfigüre edilerek ölçeklenebilir bir ağ altyapısı Cisco Packet Tracer üzerinde simüle edildi.",
+      "en": "Department-based network segmentation and security were achieved using VLAN configuration. A scalable network infrastructure was simulated on Cisco Packet Tracer by configuring OSPF, DHCP, and NAT."
+    },
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&q=80&w=800",
+    "technologies": ["Cisco Packet Tracer", "VLAN", "OSPF", "DHCP", "NAT"],
+    "githubUrl": "https://github.com/eceelifk",
+    "liveUrl": "#",
+    "category": "Network"
+  }
+]

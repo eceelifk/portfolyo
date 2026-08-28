@@ -1,0 +1,52 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hello, I am",
+    "downloadCv": "Download CV",
+    "contactMe": "Contact Me"
+  },
+  "about": {
+    "title": "About Me",
+    "myBio": "I focus on developing modern, high-performance, and user-centric solutions in web technologies. I build web applications with HTML, CSS, JavaScript, and React, and desktop projects with Java, C, and C++. I am an engineering candidate with analytical thinking skills, eager to learn.",
+    "education": "Education",
+    "department": "Computer Engineering",
+    "year": "2023 - 2027",
+    "university": "Istanbul Rumeli University",
+    "experience": "Experience",
+    "journey": "Microsoft AI Innovators Summer Internship Program",
+    "beginning": "July 2026 - September 2026",
+    "journeyDesc": "",
+    "certificates": "Certifications",
+    "certificatesList": [
+      "2026 Microsoft AI Innovators Internship Program",
+      "2026 BTK Akademi - Intro to Machine Learning & Deep Learning",
+      "2026 Istanbul Data Community - Power BI Training Program",
+      "2025 Talent Coders - Cyber Security Camp & Tech Camp",
+      "2024-2025 BTK Akademi - Python, Java, C, C++ Programming"
+    ],
+    "interests": "Interests",
+    "interestsDesc": "Web technologies, artificial intelligence, following new tech, reading sci-fi, and playing strategy games."
+  },
+  "skills": {
+    "title": "Skills"
+  },
+  "projects": {
+    "title": "My Projects",
+    "viewProject": "View Project"
+  },
+  "contact": {
+    "title": "Contact",
+    "infoTitle": "Contact Information",
+    "emailLabel": "Email",
+    "locationLabel": "Location",
+    "social": "Social Media",
+    "workTogether": "Let's Work Together",
+    "workDescription": "Feel free to contact me for new projects and collaborations."
+  }
+}

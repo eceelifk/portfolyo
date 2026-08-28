@@ -1,0 +1,23 @@
+{
+  "name": "Elif Kavak",
+  "title": {
+    "tr": "Bilgisayar Mühendisliği Öğrencisi",
+    "en": "Computer Engineering Student"
+  },
+  "bio": {
+    "tr": "Bilgisayar Mühendisliği 4. sınıf öğrencisi olarak yazılım geliştirme alanındaki becerilerimi sürekli geliştirmeye odaklanıyorum. Analitik düşünebilen, yaratıcı ve detaylara önem veren bir mühendis adayı olarak, teknik bilgilerimi gerçek dünya projelerinde uygulayabileceğim bir staj fırsatı arıyorum.",
+    "en": "As a 4th-year Computer Engineering student, I am focused on continuously improving my software development skills. As an analytically thinking, creative, and detail-oriented engineering candidate, I am looking for an internship opportunity where I can apply my technical knowledge in real-world projects."
+  },
+  "avatar": "/p2.png",
+  "email": "kavakelif756@gmail.com",
+  "phone": "0536 217 13 73",
+  "location": {
+    "tr": "İstanbul, Türkiye",
+    "en": "Istanbul, Turkey"
+  },
+  "social": {
+    "github": "https://github.com/eceelifk",
+    "linkedin": "https://linkedin.com/in/elif-ece-kavak-4a4481303"
+  },
+  "cvFile": "/cv.pdf"
+}

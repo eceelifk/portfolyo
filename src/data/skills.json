@@ -1,0 +1,35 @@
+[
+  {
+    "category": "Programlama Dilleri",
+    "items": [
+      { "name": "Python", "level": 90, "icon": "Py" },
+      { "name": "Java", "level": 85, "icon": "Coffee" },
+      { "name": "JavaScript (ES6+)", "level": 85, "icon": "Code" },
+      { "name": "C / C++", "level": 80, "icon": "Terminal" }
+    ]
+  },
+  {
+    "category": "Web Teknolojileri",
+    "items": [
+      { "name": "React.js", "level": 90, "icon": "Atom" },
+      { "name": "Node.js (Express.js)", "level": 85, "icon": "Server" },
+      { "name": "Tailwind CSS", "level": 95, "icon": "Palette" },
+      { "name": "HTML5 & CSS3", "level": 95, "icon": "Layout" }
+    ]
+  },
+  {
+    "category": "Yapay Zeka & Veri Bilimi",
+    "items": [
+      { "name": "Machine Learning", "level": 85, "icon": "BrainCircuit" },
+      { "name": "PyTorch & XGBoost", "level": 80, "icon": "Cpu" },
+      { "name": "Pandas & NumPy", "level": 90, "icon": "Table" }
+    ]
+  },
+  {
+    "category": "Veritabanı Yönetimi",
+    "items": [
+      { "name": "SQL (MySQL, SQL Server)", "level": 90, "icon": "Database" },
+      { "name": "NoSQL (MongoDB)", "level": 85, "icon": "Server" }
+    ]
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Hakkımda",
+    "skills": "Yetenekler",
+    "projects": "Projeler",
+    "contact": "İletişim"
+  },
+  "hero": {
+    "greeting": "Merhaba, ben",
+    "downloadCv": "CV İndir",
+    "contactMe": "İletişime Geç"
+  },
+  "about": {
+    "title": "Hakkımda",
+    "myBio": "Web teknolojileri alanında kendimi geliştirerek modern, performanslı ve kullanıcı odaklı çözümler üretmeye odaklanıyorum. HTML, CSS, JavaScript ve React ile web uygulamaları geliştiriyor; Java, C ve C++ ile masaüstü projeler üretiyorum. Analitik düşünme yeteneğine sahip, öğrenmeye açık bir mühendis adayıyım.",
+    "education": "Eğitim",
+    "department": "Bilgisayar Mühendisliği",
+    "year": "2023 - 2027",
+    "university": "İstanbul Rumeli Üniversitesi",
+    "experience": "Deneyim",
+    "journey": "Microsoft AI Innovators Summer Internship Programı",
+    "beginning": "Temmuz 2026 - Eylül 2026",
+    "journeyDesc": "",
+    "certificates": "Sertifikalar",
+    "certificatesList": [
+      "2026 Microsoft AI Innovators Internship Program",
+      "2026 BTK Akademi - Makine Öğrenimi & Derin Öğrenmeye Giriş",
+      "2026 İstanbul Veri Topluluğu - Power BI Training Programı",
+      "2025 Talent Coders - Siber Güvenlik Kampı & Tech Camp",
+      "2024-2025 BTK Akademi - Python, Java, C, C++ Programlama"
+    ],
+    "interests": "İlgi Alanları",
+    "interestsDesc": "Web teknolojileri, yapay zeka, yeni teknolojileri takip etmek, bilim kurgu okumak ve strateji oyunları oynamak."
+  },
+  "skills": {
+    "title": "Yetenekler"
+  },
+  "projects": {
+    "title": "Projelerim",
+    "viewProject": "Projeyi İncele"
+  },
+  "contact": {
+    "title": "İletişim",
+    "infoTitle": "İletişim Bilgileri",
+    "emailLabel": "E-posta",
+    "locationLabel": "Konum",
+    "social": "Sosyal Medya",
+    "workTogether": "Birlikte Çalışalım",
+    "workDescription": "Yeni projeler ve iş birlikleri için benimle iletişime geçebilirsiniz."
+  }
+}
